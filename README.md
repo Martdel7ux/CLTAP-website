@@ -20,13 +20,11 @@ Open `index.html` in a browser. To publish, upload everything except `site-expor
 
 ## Enrol form
 
-The site has no server, so the form can't store submissions itself. By default, pressing Submit opens the visitor's email app with a message to info@cltap.cy that already has their details in it.
+Submissions go to Formspree (endpoint `https://formspree.io/f/xqpbkrdv`), which emails each one to info@cltap.cy. Replying to that email replies to the applicant. To change where submissions go, change the address in your Formspree dashboard. To use a different form, change `action` and `data-endpoint` on the `<form>` tag in `enrol/index.html`.
 
-To receive submissions directly instead:
+## Deploying
 
-1. Create a free form at a service such as https://formspree.io.
-2. Copy the form's endpoint URL.
-3. In `enrol/index.html`, paste it into `data-endpoint=""` on the `<form>` tag.
+The GitHub repository is connected to Vercel. Pushing to `main` updates https://cltap.cy automatically.
 
 ## Changing colours
 
