@@ -62,11 +62,10 @@ p:last-child { margin-bottom: 0; }
 
 /* ---------- Shared pieces ---------- */
 .eyebrow {
-  display: inline-flex; align-items: flex-start; gap: 10px;
+  display: block;
   font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--gold-text); margin-bottom: 20px;
 }
-.eyebrow::before { content: ""; flex: none; width: 7px; height: 7px; margin-top: 0.55em; border-radius: 50%; background: currentColor; }
 .on-dark .eyebrow, .eyebrow.light { color: var(--gold); }
 
 .section-head { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px 64px; align-items: end; margin-bottom: 56px; }
